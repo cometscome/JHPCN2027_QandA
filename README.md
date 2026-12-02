@@ -15,7 +15,7 @@
 次の2行をチャットに貼り、2行目を自分の質問に替えてください。
 
 ```text
-https://github.com/cometscome/JHPCN2027_QandA/blob/main/README.md
+https://github.com/cometscome/JHPCN2027_QandA/blob/main/README.md のスキルを読んでください。
 リソースはいくら分提供されますか？
 ```
 
